@@ -1,4 +1,4 @@
-package com.newtenco.blog.core.errors.ex;
+package com.newtenco.blog.core.handler.ex;
 
 import com.newtenco.blog.core.util.ErrorCode;
 import lombok.Getter;
